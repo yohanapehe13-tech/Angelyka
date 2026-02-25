@@ -1,0 +1,425 @@
+/* =============================================
+(1) GLOBAL
+============================================= */
+html, body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, table{
+    max-width: 100%;
+}
+
+/* =============================================
+(2) BODY
+============================================= */
+:root{
+    --footer-h: 64px;
+
+    /* WARNA HARI */
+    --senin:  #191dfc;
+    --selasa: #06692ad4;
+    --rabu:   #977539;
+    --kamis:  #7c3aed;
+    --jumat:  #b83333;
+}
+
+body{
+    background: linear-gradient(120deg, #0d1ad52f, #b8bed8, hsl(217, 21%, 76%));
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: calc(var(--footer-h) + env(safe-area-inset-bottom));
+}
+
+/* =============================================
+(3) NAVBAR
+============================================= */
+.navbar-grad{
+    background: linear-gradient(135deg, #ccd3df, #6f81a8, #a37ee2);
+}
+
+.brand-logo{
+    width: clamp(26px, 6vw, 40px);
+}
+
+.brand-text{
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #111213;
+}
+
+/* =============================================
+(4) HEADER CARD
+============================================= */
+.th-sub{
+    font-size: 13px;
+    color: #004ffa;
+}
+
+.th-badge{
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+}
+
+/* =============================================
+(5) GLASS BOX
+============================================= */
+.glass-box{
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* =============================================
+(6) TABS HARI
+============================================= */
+.jadwal-tabs{
+    gap: 10px;
+}
+
+.jadwal-tabs .nav-link{
+    font-weight: 800;
+    color: #1f2937;
+}
+
+/* TAB AKTIF PER HARI */
+.tab-senin.active{
+    background: var(--senin) !important;
+    color: #fff !important;
+}
+
+.tab-selasa.active{
+    background: var(--selasa) !important;
+    color: #fff !important;
+}
+
+.tab-rabu.active{
+    background: var(--rabu) !important;
+    color: #111827 !important;
+}
+
+.tab-kamis.active{
+    background: var(--kamis) !important;
+    color: #fff !important;
+}
+
+.tab-jumat.active{
+    background: var(--jumat) !important;
+    color: #fff !important;
+}
+
+/* TAB CONTENT BOX */
+.jadwal-tabcontent{
+    border: 1px solid rgba(0,0,0,.08);
+    border-radius: 14px;
+    overflow: hidden;
+    background: rgba(255,255,255,.55);
+}
+
+/* =============================================
+(7) TABLE
+============================================= */
+.table-responsive{
+    -webkit-overflow-scrolling: touch;
+}
+
+.col-jam{ width: 70px; }
+.col-waktu{ width: 170px; }
+
+.td-guru{
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* =============================================
+(8) GURU CARD
+============================================= */
+.guru-img{
+    width: clamp(64px, 22vw, 90px);
+    height: clamp(82px, 28vw, 110px);
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.guru-name{
+    background: #e7f1ff;
+    color: #0b2f6a;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+
+/* =============================================
+(9) FOOTER
+============================================= */
+.footer-fixed{
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+}
+
+.footer-neon{
+    background: linear-gradient(135deg, #0d6efd, #1437e5, #7209b7);
+    min-height: var(--footer-h);
+}
+
+/* =============================================
+(10) RESPONSIVE HP
+============================================= */
+@media (max-width: 576px){
+
+    .glass-box{
+        padding: 12px;
+    }
+
+    .jadwal-tabs{
+        gap: 6px;
+    }
+
+    .jadwal-tabs .nav-link{
+        padding: 8px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    table{
+        font-size: 12px;
+    }
+
+    th, td{
+        padding: 10px 8px;
+    }
+
+    .col-jam{ width: 56px; }
+    .col-waktu{ width: 130px; }
+}
+
+/* ===== Header Jadwal (seperti contoh gambar) ===== */
+.header-jadwal{
+    position: relative;
+    border-radius: 22px;
+    background: #ffffff;
+    padding: 26px 30px;
+    box-shadow:
+        0 20px 40px rgba(99, 102, 241, .25),
+        0 10px 20px rgba(0, 0, 0, .08);
+    overflow: hidden;
+}
+
+/* Garis gradasi atas */
+.header-jadwal::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #6366f1,
+        #7c3aed,
+        #a855f7
+    );
+}
+
+/* Badge KBM ONLINE menyesuaikan th-badge */
+.header-jadwal .th-badge{
+    font-size: 14px;
+    padding: 12px 22px;
+    box-shadow:
+        0 10px 25px rgba(124, 58, 237, .45);
+}
+
+/* Responsive HP */
+@media (max-width: 576px){
+    .header-jadwal{
+        padding: 18px 16px;
+    }
+
+    .header-jadwal h4{
+        font-size: 16px;
+    }
+}
+
+.btn-hubungi{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 10px 18px;
+
+    background: #198754;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(25,135,84,.4);
+    transition: .25s;
+}
+
+.btn-hubungi:hover{
+    background: #157347;
+    transform: translateY(-2px);
+}
+
+/* Card Box Utama */
+.cardbox-jadwal{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 22px 26px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.12);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Garis gradasi atas */
+.cardbox-jadwal::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #7c3aed,
+        #a855f7
+    );
+}
+
+/* Isi card */
+.cardbox-inner{
+    position: relative;
+    z-index: 1;
+}
+
+/* Judul */
+.cardbox-title{
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #0f172a;
+}
+
+/* Sub judul */
+.cardbox-sub{
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Badge KBM */
+.cardbox-badge{
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, .45);
+    white-space: nowrap;
+}
+
+/* Responsive HP */
+@media (max-width: 576px){
+    .cardbox-jadwal{
+        padding: 16px 18px;
+    }
+
+    .cardbox-title{
+        font-size: 16px;
+    }
+
+    .cardbox-sub{
+        font-size: 12px;
+    }
+
+    .cardbox-badge{
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+}
+
+.btn-hubungi {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #1fa855;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.btn-hubungi i {
+  font-size: 18px;
+}
+
+.btn-hubungi:hover {
+  background: #168f48;
+  transform: translateY(-2px);
+}
+
+/* ================= FOOTER SESUAI GAMBAR ================= */
+
+.footer-lsp {
+  background: linear-gradient(
+    90deg,
+    #aeb7c6 0%,
+    #9ea8c4 40%,
+    #8f90c8 70%,
+    #8a79d6 100%
+  );
+  padding: 25px 0;
+  margin-top: 60px;
+}
+
+.footer-title {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: 'Times New Roman', serif;
+  color: #111;
+}
+
+.footer-copy {
+  font-size: 16px;
+  color: #111;
+}
+
+/* ================= FOOTER MODERN ================= */
+
+.footer-modern {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #aeb7c6, #9ea8c4, #8f90c8, #8a79d6);
+  padding: 14px 0;
+  box-shadow: 0 -3px 15px rgba(0, 0, 0, 0.202);
+  z-index: 999;
+}
+
+.footer-text {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.footer-copy {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* Supaya konten tidak tertutup footer */
+body {
+  padding-bottom: 80px;
+}

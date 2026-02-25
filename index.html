@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadwal KBM</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=SN+Pro&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =============================================
+NAVBAR
+============================================= -->
+<nav class="navbar navbar-dark navbar-grad shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="Logo4.png" alt="Logo4" width="50" height="50">
+      <span class="brand-text">Project Ujian LSP</span>
+    </a>
+  </div>
+</nav>
+
+<!-- =============================================
+KONTEN UTAMA
+============================================= -->
+<main class="container py-4 py-md-5">
+
+<!-- HEADER CARD -->
+<div class="cardbox-jadwal mb-4">
+  <div class="cardbox-inner d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+    <!-- Judul -->
+    <div>
+      <h4 class="cardbox-title mb-1">
+        JADWAL KBM KELAS XII TJKT 2
+      </h4>
+      <div class="cardbox-sub">
+        Semester Genap · Tahun Ajaran 2025/2026
+      </div>
+    </div>
+
+    <!-- Badge -->
+    <span class="cardbox-badge">
+      KBM ONLINE
+    </span>
+
+  </div>
+</div>
+
+<!-- =============================================
+GLASS BOX
+============================================= -->
+<section class="glass-box">
+
+<!-- TAB HARI -->
+<ul class="nav nav-pills jadwal-tabs mb-3" role="tablist">
+  <li class="nav-item">
+    <button class="nav-link active tab-senin" data-bs-toggle="tab" data-bs-target="#pane-senin">Senin</button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link tab-selasa" data-bs-toggle="tab" data-bs-target="#pane-selasa">Selasa</button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link tab-rabu" data-bs-toggle="tab" data-bs-target="#pane-rabu">Rabu</button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link tab-kamis" data-bs-toggle="tab" data-bs-target="#pane-kamis">Kamis</button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link tab-jumat" data-bs-toggle="tab" data-bs-target="#pane-jumat">Jumat</button>
+  </li>
+</ul>
+
+<!-- TAB CONTENT -->
+<div class="tab-content jadwal-tabcontent">
+
+<!-- ================= SENIN ================= -->
+<div class="tab-pane fade show active" id="pane-senin">
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle jadwal-table">
+<thead class="table-light">
+<tr>
+<th class="text-center">Jam</th>
+<th>Waktu</th>
+<th>Guru & Mapel</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td class="text-center fw-bold">1</td>
+<td>07.15 - 10.45</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Pemrograman Web</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img" alt="Guru">
+<div class="guru-name">Riweldo H. Sayuna, S.T</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">2</td>
+<td>12.15 - 15.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Konsentrasi Kejuruan</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img" alt="Guru">
+<div class="guru-name">Petrus P. Atasoge, S.Kom</div>
+
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ================= SELASA ================= -->
+<div class="tab-pane fade" id="pane-selasa">
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle jadwal-table">
+<thead class="table-light">
+<tr>
+<th class="text-center">Jam</th>
+<th>Waktu</th>
+<th>Guru & Mapel</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td class="text-center fw-bold">1</td>
+<td>07.15 - 10.45</td>
+<td class="td-guru">
+<div class="fw-bold text-center">PPKN</div>
+<img src="Avatar2.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Sisilia Keban, S.Pd</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">2</td>
+<td>10.45 - 12.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Matematika</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Karolus Pi, S.Pd</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">3</td>
+<td>12.15 - 15.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Konsentrasi Kejuruan</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Petrus P. Atasoge, S.Kom</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ================= RABU ================= -->
+<div class="tab-pane fade" id="pane-rabu">
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle jadwal-table">
+<thead class="table-light">
+<tr>
+<th class="text-center">Jam</th>
+<th>Waktu</th>
+<th>Guru & Mapel</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td class="text-center fw-bold">1</td>
+<td>07.15 - 10.45</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Konsentrasi TJKT</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Petrus P. Atasoge, S.Kom</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">2</td>
+<td>12.15 - 15.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Kewirausahaan dan Inovasi</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Frengky Lesingangi, S.T</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ================= KAMIS ================= -->
+<div class="tab-pane fade" id="pane-kamis">
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle jadwal-table">
+<thead class="table-light">
+<tr>
+<th class="text-center">Jam</th>
+<th>Waktu</th>
+<th>Guru & Mapel</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td class="text-center fw-bold">1</td>
+<td>07.15 - 10.45</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Bahasa Inggris</div>
+<img src="Avatar2.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Rita Bire, S.Pd</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">2</td>
+<td>10.45 - 12.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Pendidikan Agama Katolik</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">J. Dacosta, S.Pd</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text-center fw-bold">3</td>
+<td>12.15 - 15.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Bahasa Indonesia</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Riko Anggri Utomo, S.Pd</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- ================= JUMAT ================= -->
+<div class="tab-pane fade" id="pane-jumat">
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle jadwal-table">
+<thead class="table-light">
+<tr>
+<th class="text-center">Jam</th>
+<th>Waktu</th>
+<th>Guru & Mapel</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td class="text-center fw-bold">1</td>
+<td>07.15 - 12.15</td>
+<td class="td-guru">
+<div class="fw-bold text-center">Konsentrasi TJKT</div>
+<img src="Avatar.jpg" class="img-thumbnail guru-img">
+<div class="guru-name">Petrus P. Atasoge, S.Kom</div>
+<a href="https://wa.me/6281234567890" target="_blank" class="btn-hubungi">
+  <i class="fab fa-whatsapp"></i> Hubungi
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+</div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer-modern">
+  <div class="container-fluid px-4">
+    <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+      <!-- Kiri -->
+      <div class="d-flex align-items-center gap-2 text-dark">
+        <img src="Logo4.png" width="35" height="35" alt="logo">
+        <span class="footer-text">Project Ujian LSP </span>
+      </div>
+
+      <!-- Kanan -->
+      <div class="text-dark footer-copy">
+        @2026 - Project Ujian LSP
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
